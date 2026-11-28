@@ -1,1 +1,1 @@
-this is my music-playlist-manager 
+this is my music-playlist-manager. 
